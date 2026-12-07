@@ -19,25 +19,26 @@ export default function Landing() {
       </header>
       <nav id='landing__nav' className='nav-bar'>
         <ul>
-          <li><a href="#landing__about-me">About Me</a></li>
-          <li><a href="#landing__featured-project">Featured Project</a></li>
-          <li><a href="#landing__other-projects">Other Projects</a></li>
-          <li><a href="#landing__links">Links</a></li>
+          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#featured-project">Featured Project</a></li>
+          <li><a href="#other-projects">Other Projects</a></li>
+          <li><a href="#links">Links</a></li>
         </ul>
       </nav>
       <main id='landing__main'>
-        <section id="landing__about-me">
+        <section id="about-me" className="landing__about-me">
           <h2>About Me</h2>
           <div id='landing__bio' className='med-background'>
-            <p>Hello! I'm Ryan Samoyedny, a Game Design and Development Student at RIT. I have interests in web development, game programming, and 3D art. I have experience in Unity, Unreal Enging, MonoGame, Maya, Blender, Vite, and React. For languages, I have used: C#, C++, Python, HTML, CSS, JavaScript, TypeScript, and Blueprints Visual Scripting for past projects.</p>
+            <p>Hello! I'm Ryan Samoyedny, a Game Design and Development Student at RIT. I have interests in game systems programming, web development, and 3D art.</p>
+            <p>I have experience in Unity, Unreal Engine, MonoGame, Arduino, Maya, Blender, and React. For languages, I am proficient in: C#, C++, HTML/CSS, JavaScript, TypeScript, and Blueprints Visual Scripting.</p>
             <p>Outside of games, I like to crochet and knit. I'm also the Vice President for <a href="https://campusgroups.rit.edu/han/home/">Hooks and Needles</a> at RIT.</p>
           </div>
         </section>
-        {featuredProject ? <section id="landing__featured-project">
+        {featuredProject ? <section id="featured-project" className="landing__featured-project">
           <h2>Featured Project</h2>
           <ProjectData project={featuredProject} />
         </section> : <></>}
-        {projectsList ? <section id="landing__other-projects">
+        {projectsList ? <section id="other-projects" className="landing__other-projects">
           <h2>Other Projects</h2>
           <ul>
             {projectsList?.map((project, index) => {
@@ -51,7 +52,7 @@ export default function Landing() {
         </section> : <></>}
       </main>
       <footer id="landing__footer">
-        <ul>
+        <ul id="links">
           <li><a href="https://github.com/rsamoyedny" target="_blank" rel="noopener noreferrer">GitHub</a></li>
           <li><a href="https://ry313.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a></li>
           <li><a href="https://www.linkedin.com/in/rsamoyedny/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>

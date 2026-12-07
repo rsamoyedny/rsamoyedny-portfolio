@@ -6,17 +6,34 @@
             "alt": ""
         },
         "tags": [
-            "C#", "C++", "Unity", "Arduino", "Blender"
-
+            "Systems Programming", "3D Art", "C#", "Unity", "Arduino", "Blender"
         ],
         "description": "A two player Mixed Reality puzzle game. The two of you have been given a mission: disarm a bomb located somewhere in an office. One of you will be in VR, exploring the office, and the other will be the \"man in the chair,\" able to hack various devices with your console. Final project for XR Asset Production.",
-        "role": "Independently created. Modeled and textured props. Optimized lighting, graphics, and physics for Virtual Reality. Created an Arduino console that interacts with the game.",
+        "role": "Independently created. Modeled and textured props. Optimized lighting, graphics, and physics for Virtual Reality. Programmed serial communication between a custom Unity input system and an Arduino console.",
         "link": {
             "href": "https://youtu.be/zwhfPdlJBmI",
             "text": "Watch Video"
         }
     },
     "projectsList": [
+        {
+            "title": "Rodent Redemption",
+            "description": "You are a rat mafioso tasked with a hit on the local exterminator; it will take exploring the exterminator's house, solving platforming puzzles, and collecting cheese to carry through. Final project for Game Design and Development II.",
+            "role": "Collaborated in a group of five as a systems programmer. Developed player character movement and grabbing systems to feel \"rat-like.\" Planned and led group meetings.",
+            "image": {
+                "src": "./project-images/RodentRedemption.png",
+                "alt": "Rodent Redemption logo"
+            },
+            "tags": [
+                "Systems Programming",
+                "C#",
+                "Unity"
+            ],
+            "link": {
+                "href": "https://bellam1204.itch.io/rodent-redemption",
+                "text": "Download on itch.io"
+            }
+        },
         {
             "title": "Changeling VR",
             "description": "\"ChangelingVR is a virtual reality first-person interactive mystery. Enter the thoughts of each one you touch: A different memory, a different world, a different story.\" - Steam Description",
@@ -39,12 +56,14 @@
         {
             "title": "Escape Void",
             "description": "An escape room puzzle game. You are trapped in the void, where there is nothing but you and some doors. Explore the rooms to try and find a way to escape. Final project for Introduction to Web Technology for Game Developers.",
-            "role": "Independently created. Programmed a scene system and a point and click gameplay mechanic. Drew custom sprites in Krita.",
+            "role": "Independently created. Programmed a scene system and a point and click gameplay mechanic. Designed several escape room styled puzzles. Drew custom sprites in Krita.",
             "image": {
                 "src": "./project-images/EscapeVoid.png",
                 "alt": "In the void in Escape Void"
             },
             "tags": [
+                "Systems Programming",
+                "Design",
                 "HTML/CSS",
                 "JavaScript",
                 "Krita"
@@ -56,14 +75,14 @@
         },
         {
             "title": "Search of the Cabin",
-            "description": "Explore a seemingly normal cabin, discovering the hidden lab found below. Something is in there. Final project for 3D Animation and Asset Production.",
-            "role": "Independently created. Modeled and textured environment, props, and character.",
+            "description": "Explore a seemingly abandoned cabin, discovering the hidden lab found in its basement. You are not alone. Final project for 3D Animation and Asset Production.",
+            "role": "Independently created. Designed a level with a focus on environmental storytelling. Modeled and textured a multi-room environment, several props, and a fully rigged character.",
             "image": {
                 "src": "./project-images/SearchOfTheCabin.png",
                 "alt": "Search of the Cabin basement lab"
             },
             "tags": [
-                "3D Art", "Maya", "Unity"
+                "Level Design", "3D Art", "Maya", "Unity"
             ],
             "link": {
                 "href": "https://ry313.itch.io/search-of-the-cabin",
@@ -101,7 +120,9 @@
                 "href": "https://genuinesanta.itch.io/dungeon-raider",
                 "text": "Download on itch.io"
             }
-        },
+        }
+    ],
+    "projects-list-unused":[
         {
             "title": "Ritual Realties",
             "description": "You are a realtor who specializes in the paranormal. Take pictures of your clients’ haunted houses, making sure to not to capture any hauntings along the way.",
