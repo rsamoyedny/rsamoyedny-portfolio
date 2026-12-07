@@ -43,6 +43,7 @@
                 "alt": "Changeling VR logo"
             },
             "tags": [
+                "Systems Programming",
                 "Debugging",
                 "Level Design",
                 "Unreal Engine",
@@ -114,7 +115,7 @@
                 "alt": "Dungeon Raiders gameplay"
             },
             "tags": [
-                "Level Design", "C#", "MonoGame", "Windows Forms"
+                "Systems Programming", "Level Design", "C#", "MonoGame", "Windows Forms"
             ],
             "link": {
                 "href": "https://genuinesanta.itch.io/dungeon-raider",
