@@ -29,6 +29,12 @@
     font-family: Verdana, Tahoma, sans-serif;
 }
 
+.hidden {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+}
+
 h1 {
     color: var(--color-h1);
 }

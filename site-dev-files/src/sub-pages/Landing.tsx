@@ -51,8 +51,9 @@ export default function Landing() {
           </ul>
         </section> : <></>}
       </main>
-      <footer id="landing__footer">
-        <ul id="links">
+      <footer id="links" className="landing__footer">
+        <h2 className="hidden">Links</h2>
+        <ul>
           <li><a href="https://github.com/rsamoyedny" target="_blank" rel="noopener noreferrer">GitHub</a></li>
           <li><a href="https://ry313.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a></li>
           <li><a href="https://www.linkedin.com/in/rsamoyedny/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
