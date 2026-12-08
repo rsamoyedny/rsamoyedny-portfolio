@@ -33,9 +33,9 @@ export default function ProjectData({ project }: { project: Project }) {
           )
         })}
       </ul> : <></>}
-      <p className="description">{project.description}</p>
-      <p className="role">{project.role}</p>
-      {project.link ? <a href={project.link.href} target="_blank" rel="noopener noreferrer">{project.link.text}</a> : <></>}
+      <p className="description" dangerouslySetInnerHTML={{ __html: project.description }} />
+      <p className="role" dangerouslySetInnerHTML={{ __html: project.role }} />
+      {project.link ? <a href={project.link.href} target="_blank" rel="noopener noreferrer" className="project-data__buttton-link">{project.link.text}</a> : <></>}
     </div>
   )
 }

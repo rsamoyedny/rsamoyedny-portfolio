@@ -9,7 +9,7 @@
             "Systems Programming", "3D Art", "C#", "Unity", "Arduino", "Blender"
         ],
         "description": "A two player Mixed Reality puzzle game. The two of you have been given a mission: disarm a bomb located somewhere in an office. One of you will be in VR, exploring the office, and the other will be the \"man in the chair,\" able to hack various devices with your console. Final project for XR Asset Production.",
-        "role": "Independently created. Modeled and textured props. Optimized lighting, graphics, and physics for Virtual Reality. Programmed serial communication between a custom Unity input system and an Arduino console.",
+        "role": "Independently created. Modeled and textured props. Optimized lighting, graphics, and physics for Virtual Reality. Used <a href=\"https://ardity.dwilches.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Ardity</a> to program the serial communication between the custom Unity input system and the Arduino console.",
         "link": {
             "href": "https://youtu.be/zwhfPdlJBmI",
             "text": "Watch Video"

@@ -73,7 +73,7 @@
 	grid-area: role;
 }
 
-.project-data a {
+.project-data__buttton-link {
 	grid-area: link;
 	font-size: 20px;
 	display: block;
@@ -87,9 +87,9 @@
 	margin: 0;
 }
 
-.project-data a:hover,
-.project-data a:focus,
-.project-data a:active {
+.project-data__buttton-link:hover,
+.project-data__buttton-link:focus,
+.project-data__buttton-link:active {
 	border-color: var(--color-red-m);
 }
 
