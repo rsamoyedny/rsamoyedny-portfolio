@@ -37,7 +37,7 @@
         {
             "title": "Changeling VR",
             "description": "\"ChangelingVR is a virtual reality first-person interactive mystery. Enter the thoughts of each one you touch: A different memory, a different world, a different story.\" - Steam Description",
-            "role": "Worked on the Completed Levels and Debugging team. Focused on updating the dev controls system, redesigning parts of existing levels, and fixing bugs.",
+            "role": "Worked on the Completed Levels and Debugging team. Focused on designing and implementing the dev controls system, redesigning parts of existing levels, and fixing bugs.",
             "image": {
                 "src": "./project-images/ChangelingVR.jpg",
                 "alt": "Changeling VR logo"
