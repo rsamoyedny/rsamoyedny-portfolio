@@ -29,7 +29,7 @@ export default function Landing() {
         <section id="about-me" className="landing__about-me">
           <h2>About Me</h2>
           <div id='landing__bio' className='med-background'>
-            <p>Hello! I'm Ryan Samoyedny, a Game Design and Development Student at RIT. I have interests in game systems programming, web development, and 3D art.</p>
+            <p>Hello! I'm Ryan Samoyedny, a Game Design and Development Student at RIT. I have interests in game programming, web development, and 3D art.</p>
             <p>I have experience in Unity, Unreal Engine, MonoGame, Arduino, Maya, Blender, and React. For languages, I am proficient in: C#, C++, HTML/CSS, JavaScript, TypeScript, and Blueprints Visual Scripting.</p>
             <p>Outside of games, I like to crochet and knit. I'm also the Vice President for <a href="https://campusgroups.rit.edu/han/home/">Hooks and Needles</a> at RIT.</p>
           </div>
