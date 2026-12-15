@@ -258,7 +258,13 @@ void drawServos() {
 ```
 
 ## Sources
-- [Rafa's post]()
-- [Mint's post]()
-- [Tone library]()
-- [SoftServo library]()
+- [Rafa's post](rafa-post)
+- [Mint's post](mint-post)
+- [Tone library](tone-lib)
+- [SoftServo library](soft-servo-lib)
+
+
+[rafa-post]: https://falicov.wordpress.com/2026/11/16/physical-computing-soundie/
+[mint-post]: https://okayso.garden/posts/frog-choir/
+[tone-lib]: https://github.com/bhagman/Tone
+[soft-servo-lib]: https://github.com/GyverLibs/SoftServo
