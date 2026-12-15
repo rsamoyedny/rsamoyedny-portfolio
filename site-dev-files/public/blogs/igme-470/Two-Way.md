@@ -225,5 +225,5 @@ void sendDialChange(int value) {
 - [SimpleWebSerial library][serial-lib]
 
 [rafa-post]: https://falicov.wordpress.com/2026/12/14/physical-computing-final-two-way/
-[mint-post]: https://okayso.garden/
+[mint-post]: https://okayso.garden/tag/igme470/
 [serial-lib]: https://fmgrafikdesign.gitbook.io/simplewebserial
