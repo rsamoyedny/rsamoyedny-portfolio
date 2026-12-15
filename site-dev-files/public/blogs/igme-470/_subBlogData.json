@@ -25,6 +25,11 @@
       "name": "Project Soundie: Frog Choir",
       "path": "Soundie",
       "file": "Soundie.md"
+    },
+    {
+      "name": "Project Two-Way",
+      "path": "Two-Way",
+      "file": "Two-Way.md"
     }
   ]
 }
