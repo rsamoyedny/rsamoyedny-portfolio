@@ -61,3 +61,9 @@
   scrollbar-color: var(--color-purple-m) #00000000;
   padding: 10px;
 }
+
+#blog-post__article blockquote{
+  background-color: var(--color-gray-d);
+  border-radius: 10px;
+  padding: 10px;
+}
